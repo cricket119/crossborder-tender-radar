@@ -1,0 +1,79 @@
+{
+  "archivedAt": "2026-11-30",
+  "items": [
+    {
+      "title": "深圳能源境外非诉项目法律服务中介机构库预选（02包）",
+      "buyer": "深圳能源集团股份有限公司",
+      "buyerType": "国企",
+      "industry": "能源环保",
+      "province": "广东",
+      "city": "深圳",
+      "targets": [
+        "未明确"
+      ],
+      "service": "律所入库",
+      "published": "2026-08-26",
+      "deadline": "2026-09-16T23:59:59+08:00",
+      "method": "公开招标",
+      "budget": "未披露",
+      "evidence": "媒体转载",
+      "url": "https://finance.sina.com.cn/stock/aigc/zab/2026-08-27/doc-inipthpc5733624.shtml",
+      "summary": "服务境外项目尽调、法律谈判、交易文件与交割；本条仅对应境外非诉标包。",
+      "projectNo": "0310-ZBZX-服务-20260170",
+      "id": "CB-009",
+      "verifiedAt": "2026-10-10",
+      "datePrecision": "day",
+      "kind": "采购公告"
+    },
+    {
+      "id": "CB-034",
+      "buyerType": "国企",
+      "kind": "采购公告",
+      "verifiedAt": "2026-10-15",
+      "datePrecision": "day",
+      "deadline": "2026-09-15T09:00:00+08:00",
+      "projectNo": "CG1100022002376537",
+      "province": "广东",
+      "city": "广州",
+      "targets": [
+        "巴西"
+      ],
+      "budget": "表列最高限价900万元（表未明确币种）；要求美元报价及结算，换算口径待核对",
+      "evidence": "官方原文",
+      "title": "南网国际（香港）拉美电池储能绿地投标法律顾问",
+      "buyer": "南方电网国际（香港）有限公司",
+      "industry": "能源电力",
+      "service": "境外投资法律服务",
+      "published": "2026-08-24",
+      "registrationDeadline": "2026-09-01T18:00:00+08:00",
+      "method": "公开招标",
+      "url": "https://www.bidding.csg.cn/zbgg/1200440147.jhtml",
+      "summary": "提供法律尽调、投资准入及反垄断审查、谈判、监管审批、SPV设立及融资支持。标题写拉美，正文明确涉及巴西法规；容量282—690MW为工程规模，未作服务预算。"
+    },
+    {
+      "id": "CB-035",
+      "buyerType": "国企",
+      "kind": "采购公告",
+      "verifiedAt": "2026-10-15",
+      "datePrecision": "day",
+      "deadline": "2026-09-16T09:00:00+08:00",
+      "projectNo": "CG1500022002367874（包1）",
+      "province": "广东",
+      "city": "广州",
+      "targets": [
+        "未明确"
+      ],
+      "budget": "115万元（包1最高限价；币种以原报价表为准）",
+      "evidence": "官方原文",
+      "title": "南网科研院国际业务属地化安全合规与风险咨询（包1）",
+      "buyer": "南方电网科学研究院有限责任公司",
+      "industry": "能源电力",
+      "service": "出海合规咨询",
+      "published": "2026-08-26",
+      "registrationDeadline": "2026-09-01T18:00:00+08:00",
+      "method": "公开招标",
+      "url": "https://www.bidding.csg.cn/zbgg/1200440455.jhtml",
+      "summary": "仅收包1：境外安全法规差异分析、跨国投资安全尽调及风险评估体系咨询，服务至2027年10月31日。排除同公告20万元国内新技术推广包，不把两包合并预算。"
+    }
+  ]
+}

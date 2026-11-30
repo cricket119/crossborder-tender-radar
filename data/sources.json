@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-30",
   "note": "已读取表示本轮或首轮读到栏目或详情，不代表全站抓取完毕。待接入、读取受限及需动态读取不计为完整覆盖。国际机构仅收与法律、跨境贸易投资及企业出海有关的服务。",
   "sources": [
     {
@@ -7,10 +7,10 @@
       "name": "中国政府采购网",
       "group": "政府与公共资源",
       "url": "https://www.ccgp.gov.cn/",
-      "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取较少内容，需动态核验；robots栏目成功，候选0条。已读仅指具体页面，不代表全站覆盖。",
+      "status": "需动态读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。低频栏目read，候选0；零候选不代表无采购。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": true
     },
     {
@@ -18,10 +18,10 @@
       "name": "全国公共资源交易平台",
       "group": "政府与公共资源",
       "url": "https://www.ggzy.gov.cn/",
-      "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功；1条关联线索待核验。已读仅指具体页面，不代表全站覆盖。",
+      "status": "读取受限",
+      "note": "已执行14主题域名及全文检索；入口读取失败：timeout。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -30,9 +30,9 @@
       "group": "政府与公共资源",
       "url": "https://www.cebpubservice.com/",
       "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（target_http_error）。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取失败：target_http_error。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -40,10 +40,10 @@
       "name": "深圳公共资源交易中心",
       "group": "政府与公共资源",
       "url": "https://www.szggzy.com/",
-      "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（proxy_error）。已读仅指具体页面，不代表全站覆盖。",
+      "status": "需动态读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -51,10 +51,10 @@
       "name": "深圳市司法局",
       "group": "政府与公共资源",
       "url": "https://sf.sz.gov.cn/ydmh/gsgg_152198/content/post_13003223.html",
-      "status": "需动态读取",
-      "note": "14主题域名及全文检索已执行；入口读取较少内容，需动态核验。已读仅指具体页面，不代表全站覆盖。",
+      "status": "已读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。另已核验风险评估采购详情。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -63,9 +63,9 @@
       "group": "政府与公共资源",
       "url": "https://swt.fujian.gov.cn/xxgk/czzj/zbcg/202609/t20260918_7215105.htm",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -73,10 +73,10 @@
       "name": "中国进出口银行集中采购",
       "group": "金融机构与境外子公司",
       "url": "http://www.eximbank.gov.cn/info/notice/jzcg/",
-      "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取较少内容，需动态核验；robots栏目成功，候选0条。已读仅指具体页面，不代表全站覆盖。",
+      "status": "需动态读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。低频栏目read，候选0；零候选不代表无采购。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": true
     },
     {
@@ -84,10 +84,10 @@
       "name": "中再寿险（香港）采购公开",
       "group": "金融机构与境外子公司",
       "url": "https://www.chinare.com.cn/hk/ggpl/index.html",
-      "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取较少内容，需动态核验；robots栏目成功，候选0条。已读仅指具体页面，不代表全站覆盖。",
+      "status": "需动态读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。低频栏目failed，候选未知；URLError。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": true
     },
     {
@@ -95,10 +95,10 @@
       "name": "中国人寿（海外）招标栏目",
       "group": "金融机构与境外子公司",
       "url": "https://chinalife.com.hk/zh-cn/about-us/tender",
-      "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取较少内容，需动态核验；robots栏目成功，候选0条。已读仅指具体页面，不代表全站覆盖。",
+      "status": "需动态读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。低频栏目read，候选0；零候选不代表无采购。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": true
     },
     {
@@ -107,9 +107,9 @@
       "group": "金融机构与境外子公司",
       "url": "https://gfjc.gf.com.cn/gyszjgg/13290.jhtml",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -118,9 +118,9 @@
       "group": "金融机构与境外子公司",
       "url": "https://www.cfcpn.com/",
       "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（timeout）。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取失败：proxy_error。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -128,10 +128,10 @@
       "name": "南方电网供应链平台",
       "group": "央企与企业采购",
       "url": "https://www.bidding.csg.cn/",
-      "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口失败（timeout），核验或交叉核对2条收录。已读仅指具体页面，不代表全站覆盖。",
+      "status": "读取受限",
+      "note": "已执行14主题域名及全文检索；入口读取失败：timeout。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -140,9 +140,9 @@
       "group": "央企与企业采购",
       "url": "https://www.cqc.com.cn/www/col65/91682.html",
       "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（timeout）。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取失败：timeout。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -151,9 +151,9 @@
       "group": "央企与企业采购",
       "url": "https://e.sinochemitc.com/cms/channel/jrongywgg1qb/index.htm",
       "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（target_http_error）。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取失败：page_not_found。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -162,9 +162,9 @@
       "group": "央企与企业采购",
       "url": "https://www.sinomega-biotech.com/cn/news/s-1.htm",
       "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（proxy_error）。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取失败：proxy_error。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -173,9 +173,9 @@
       "group": "招标代理与行业渠道",
       "url": "https://www.cntcitc.com.cn/more.html?chanType=3&chanId=12",
       "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（timeout）。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取失败：proxy_error。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -184,9 +184,9 @@
       "group": "招标代理与行业渠道",
       "url": "https://www.365trade.com.cn/",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -195,9 +195,9 @@
       "group": "招标代理与行业渠道",
       "url": "https://www.nbgodo.com/list.aspx?cid=56",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功；robots栏目成功，候选0条。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。低频栏目read，候选0；零候选不代表无采购。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": true
     },
     {
@@ -205,10 +205,10 @@
       "name": "河南招标采购综合网",
       "group": "招标代理与行业渠道",
       "url": "https://hnzbcg.cn/zhaobiao/",
-      "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（proxy_error）；robots_skipped，robots_unavailable: URLError。已读仅指具体页面，不代表全站覆盖。",
+      "status": "已读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。低频栏目read，候选0；零候选不代表无采购。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": true
     },
     {
@@ -217,9 +217,9 @@
       "group": "招标代理与行业渠道",
       "url": "https://www.hbtba.com/project/view.php?id=15846",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功，核验或交叉核对1条收录。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -227,10 +227,10 @@
       "name": "律讯网 / 律采标讯",
       "group": "专业平台与发现线索",
       "url": "http://www.lvxunlaw.com/",
-      "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功。已读仅指具体页面，不代表全站覆盖。",
+      "status": "需动态读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -239,9 +239,9 @@
       "group": "专业平台与发现线索",
       "url": "https://www.lbtong.cn/list7.html",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功，核验或交叉核对1条收录；1条关联线索待核验。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -250,9 +250,9 @@
       "group": "专业平台与发现线索",
       "url": "https://www.falvzhaobiao.com/",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功，核验或交叉核对3条收录；robots栏目成功，候选0条。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。低频栏目read，候选0；零候选不代表无采购。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": true
     },
     {
@@ -261,9 +261,9 @@
       "group": "专业平台与发现线索",
       "url": "https://www.qianlima.com/",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功，核验或交叉核对2条收录；1条关联线索待核验。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -272,9 +272,9 @@
       "group": "专业平台与发现线索",
       "url": "https://www.bidcenter.com.cn/",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功，核验或交叉核对1条收录；4条关联线索待核验。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": false,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -283,9 +283,9 @@
       "group": "国际机构渠道",
       "url": "https://www.ungm.org/Public/Notice",
       "status": "已读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功，核验或交叉核对1条收录。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -294,9 +294,9 @@
       "group": "国际机构渠道",
       "url": "https://projects.worldbank.org/en/projects-operations/procurement",
       "status": "需动态读取",
-      "note": "14主题域名及全文检索已执行；入口读取较少内容，需动态核验。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -305,9 +305,9 @@
       "group": "国际机构渠道",
       "url": "https://www.worldbank.org/en/about/corporate-procurement/business-opportunities/operational-consulting-opportunities",
       "status": "需动态读取",
-      "note": "14主题域名及全文检索已执行；入口读取成功。已读仅指具体页面，不代表全站覆盖。",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     },
     {
@@ -315,10 +315,10 @@
       "name": "亚洲开发银行咨询机会",
       "group": "国际机构渠道",
       "url": "https://www.adb.org/rss/adbbo.asp",
-      "status": "读取受限",
-      "note": "14主题域名及全文检索已执行；入口失败（timeout）。已读仅指具体页面，不代表全站覆盖。",
+      "status": "已读取",
+      "note": "已执行14主题域名及全文检索；入口读取成功（仅代表该页面）。",
       "official": true,
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
       "crawl": false
     }
   ],
