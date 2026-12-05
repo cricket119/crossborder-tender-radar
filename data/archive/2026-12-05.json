@@ -1,0 +1,30 @@
+{
+  "archivedAt": "2026-12-05",
+  "items": [
+    {
+      "id": "CB-036",
+      "buyerType": "国企",
+      "kind": "采购公告",
+      "verifiedAt": "2026-10-15",
+      "datePrecision": "day",
+      "deadline": "2026-09-09T09:00:00+08:00",
+      "projectNo": "CG1100062002383793",
+      "province": "广东",
+      "city": "广州",
+      "targets": [
+        "巴西"
+      ],
+      "budget": "80万元（表列最高限价，币种以原报价文件为准）",
+      "evidence": "官方原文",
+      "title": "南网国际巴西换流站EPS项目法律顾问",
+      "buyer": "南方电网国际有限责任公司",
+      "industry": "能源电力",
+      "service": "境外投资法律服务",
+      "published": "2026-08-31",
+      "registrationDeadline": "2026-09-07T18:00:00+08:00",
+      "method": "公开谈判采购",
+      "url": "https://www.bidding.csg.cn/fzbgg/1200440871.jhtml",
+      "summary": "采购对象为律师服务：法律尽调、市场准入及长臂管辖意见、EPS协议谈判、审批与SPV设立支持。虽背景为换流站，本站收录其独立法律服务采购。"
+    }
+  ]
+}
