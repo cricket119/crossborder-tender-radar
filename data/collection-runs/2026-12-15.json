@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-15",
+  "windowStart": "2026-09-15",
+  "windowEnd": "2026-12-15",
+  "queryFamilies": [
+    "境外 法律顾问 采购",
+    "海外 追偿 律师 选聘",
+    "香港 IPO 法律 招标",
+    "跨境 并购 尽职调查 咨询 采购",
+    "出海 投资 国别 咨询 采购",
+    "涉外 律所 入库 招募",
+    "境外 税务 咨询 采购",
+    "数据出境 合规 咨询 采购",
+    "出口管制 制裁 合规 招标",
+    "贸易救济 反倾销 法律 采购",
+    "海外 知识产权 服务 招标",
+    "中资出海 咨询 合作伙伴 招募",
+    "legal advisory consulting request for proposals",
+    "cross border investment tax due diligence procurement"
+  ],
+  "sources": [
+    {
+      "id": "ccgp",
+      "queryCount": 14,
+      "status": "需动态读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。robots-aware低频栏目read，候选0；零候选不代表无采购。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取",
+        "robots-aware栏目"
+      ]
+    },
+    {
+      "id": "ggzy",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "ceb",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：target_http_error。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "szggzy",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：proxy_error。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "szsf",
+      "queryCount": 14,
+      "status": "需动态读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "fjswt",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：proxy_error。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "exim",
+      "queryCount": 14,
+      "status": "需动态读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。robots-aware低频栏目read，候选0；零候选不代表无采购。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取",
+        "robots-aware栏目"
+      ]
+    },
+    {
+      "id": "chinare",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：timeout。robots-aware低频栏目read，候选0；零候选不代表无采购。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取",
+        "robots-aware栏目"
+      ]
+    },
+    {
+      "id": "chinalife",
+      "queryCount": 14,
+      "status": "需动态读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。robots-aware低频栏目read，候选0；零候选不代表无采购。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取",
+        "robots-aware栏目"
+      ]
+    },
+    {
+      "id": "gf",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "cfcpn",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：timeout。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "csg",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：timeout。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "cqc",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "sinochem",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：page_not_found。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "sinomega",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：timeout。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "cntcitc",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：timeout。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "365trade",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "nbgodo",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。robots-aware低频栏目read，候选0；零候选不代表无采购。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取",
+        "robots-aware栏目"
+      ]
+    },
+    {
+      "id": "hnzbcg",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。robots-aware低频栏目read，候选0；零候选不代表无采购。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取",
+        "robots-aware栏目"
+      ]
+    },
+    {
+      "id": "hbtba",
+      "queryCount": 14,
+      "status": "读取受限",
+      "note": "14主题域名及全文检索已执行；入口读取失败：timeout。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "lvxun",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "lbtong",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "falv",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。robots-aware低频栏目read，候选0；零候选不代表无采购。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取",
+        "robots-aware栏目"
+      ]
+    },
+    {
+      "id": "qianlima",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "bidcenter",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "ungm",
+      "queryCount": 14,
+      "status": "需动态读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "wbgproject",
+      "queryCount": 14,
+      "status": "需动态读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "wbgcorp",
+      "queryCount": 14,
+      "status": "已读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    },
+    {
+      "id": "adb",
+      "queryCount": 14,
+      "status": "需动态读取",
+      "note": "14主题域名及全文检索已执行；入口页面读取成功，仅代表该页，未核实全站覆盖。",
+      "methods": [
+        "Web域名及全文检索",
+        "TinyFish批量读取"
+      ]
+    }
+  ],
+  "methods": [
+    "406项查询、102批Web调用完成，追加近期与官方详情反查",
+    "TinyFish读取29入口及16条旧线索，每批至多10URL",
+    "7个robots-aware栏目候选0；逐条正文核验与变更关联"
+  ],
+  "result": {
+    "added": 5,
+    "promotedLeads": 3,
+    "updatedResults": 2,
+    "archived": 4,
+    "archivedLeads": 0,
+    "total": 73,
+    "results": 17,
+    "leads": 14
+  },
+  "addedIDs": [
+    "CB-084",
+    "CB-085",
+    "CB-086",
+    "CB-087",
+    "CB-088"
+  ],
+  "limitations": [
+    "未明示时区的期限只记录原文字面，不猜测北京时间",
+    "济宁涉外知识产权12月转载正文实际为4月征集，排除为新招标",
+    "国际机构未核实新增相关机构采购；个人咨询招聘不纳入",
+    "会员遮蔽、超时及动态空壳真实记录；未绕过访问控制",
+    "江苏中烟为候选结果，并非最终成交；GH供应商名称待原文确认"
+  ]
+}

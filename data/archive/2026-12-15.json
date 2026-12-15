@@ -1,0 +1,108 @@
+{
+  "archivedAt": "2026-12-15",
+  "items": [
+    {
+      "title": "中国电信国际2026—2029年劳动人力法律顾问框架",
+      "buyer": "中国电信国际有限公司",
+      "buyerType": "国企",
+      "industry": "通信科技",
+      "province": "未明确",
+      "city": "未明确",
+      "targets": [
+        "中国香港"
+      ],
+      "service": "境外法律顾问",
+      "published": "2026-09-11",
+      "deadline": "2026-09-21T10:00:00+08:00",
+      "method": "公开谈判",
+      "budget": "未设最高限价",
+      "evidence": "聚合平台转载",
+      "url": "https://jx.zhaobiao.lanyancloud.com/notice/59cfebacbb864246",
+      "summary": "设置国内、香港两个标包，提供三年劳动人力法律服务。转载地域标注江西，未据此认定采购方所在地。",
+      "projectNo": null,
+      "id": "CB-006",
+      "verifiedAt": "2026-10-10",
+      "datePrecision": "day",
+      "kind": "采购公告"
+    },
+    {
+      "title": "国际公司境外项目法律服务",
+      "buyer": "未完整披露（化学云采体系）",
+      "buyerType": "未明确",
+      "industry": "化工与工程",
+      "province": "北京",
+      "city": "北京",
+      "targets": [
+        "未明确"
+      ],
+      "service": "境外项目法律",
+      "published": "2026-09-11",
+      "deadline": null,
+      "method": "询比采购",
+      "budget": "未披露",
+      "evidence": "信息不完整",
+      "url": "https://m.bidcenter.com.cn/news-1-441688323.html",
+      "summary": "境外项目专项法律服务；转载遮蔽采购人及编号，待官方核验。",
+      "projectNo": null,
+      "id": "CB-007",
+      "verifiedAt": "2026-10-10",
+      "datePrecision": "day",
+      "kind": "采购公告"
+    },
+    {
+      "title": "中再寿险（香港）常年法律顾问采购结果披露",
+      "buyer": "中再寿险（香港）有限公司",
+      "industry": "金融保险",
+      "province": "中国香港",
+      "city": "中国香港",
+      "targets": [
+        "未明确"
+      ],
+      "service": "境外法律顾问",
+      "published": "2026-09-14",
+      "deadline": null,
+      "method": "邀请招标",
+      "budget": "117万元港币（采购预算）",
+      "evidence": "官方原文",
+      "url": "https://www.chinare.com.cn/hk/articleFileDir/2026-09/14/3adbb677c9f947bf9fdbf625395832d6.pdf",
+      "summary": "公开表已列中选律所，供市场观察。服务国别范围未完整披露；发布日期由官网栏目核验。",
+      "projectNo": null,
+      "id": "CB-021",
+      "buyerType": "企业",
+      "kind": "采购结果",
+      "verifiedAt": "2026-10-10",
+      "datePrecision": "day",
+      "relatedSources": [
+        {
+          "label": "官网采购栏目（披露日期）",
+          "url": "https://www.chinare.com.cn/hk/ggpl/index.html"
+        }
+      ]
+    },
+    {
+      "id": "CB-044",
+      "kind": "采购公告",
+      "buyerType": "企业",
+      "province": "未明确",
+      "city": "未明确",
+      "targets": [
+        "叙利亚"
+      ],
+      "budget": "无最高报价限价",
+      "projectNo": "3412-PS202609110070（标题披露）",
+      "deadline": null,
+      "verifiedAt": "2026-10-20",
+      "datePrecision": "day",
+      "title": "中化勘探叙利亚资产出售及常年法律顾问",
+      "buyer": "Sinochem Petroleum Exploration Production Co., Ltd.",
+      "industry": "能源化工",
+      "service": "境外投资法律服务",
+      "published": "2026-09-11",
+      "method": "谈判采购",
+      "evidence": "信息不完整",
+      "url": "https://www.falvzhaobiao.com/news-fb4d8b3406581ec788be802f858218d2/",
+      "summary": "两年叙利亚资产出售及常年法律服务，远程履约，合同由Sinochem Petroleum Limited签署；采购人英文名由转载英文正文核实。文件获取9月22日17:30、响应9月24日09:30，中文时区被遮蔽，暂不换算北京时间。"
+    }
+  ],
+  "leads": []
+}
